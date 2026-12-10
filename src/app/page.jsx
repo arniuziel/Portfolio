@@ -37,9 +37,11 @@ export default function Home() {
   return (
     <div className="home-page">
       <div className="home-shell">
-        <div className="home-content">
+        <div className="home-navbar mx-auto w-full max-w-[1120px] px-4">
           <Navbar active="Home" />
+        </div>
 
+        <div className="home-content">
           <Intro />
 
           <main className="home-grid">

@@ -43,7 +43,10 @@ const linkClassName =
 export default function AboutContactLinks() {
   return (
     <div className="flex flex-col items-start">
-      <nav aria-label="Social media" className="flex flex-col items-start gap-2 p-1">
+      <nav
+        aria-label="Social media"
+        className="flex flex-col items-start gap-2 p-1"
+      >
         {socialLinks.map((link) => (
           <a
             key={link.icon}
@@ -54,19 +57,43 @@ export default function AboutContactLinks() {
             className={linkClassName}
           >
             <span aria-hidden="true" className="relative h-6 w-6 shrink-0">
-              <Image src={iconPaths[link.icon].light} alt="" width={24} height={24} className="block dark:hidden" />
-              <Image src={iconPaths[link.icon].dark} alt="" width={24} height={24} className="hidden dark:block" />
+              <Image
+                src={iconPaths[link.icon].light}
+                alt=""
+                width={24}
+                height={24}
+                className="block dark:hidden"
+              />
+              <Image
+                src={iconPaths[link.icon].dark}
+                alt=""
+                width={24}
+                height={24}
+                className="hidden dark:block"
+              />
             </span>
             <span>{link.label}</span>
           </a>
         ))}
       </nav>
 
-      <div className="border-t border-zinc-100 px-1 py-8 dark:border-zinc-700/40 md:mt-1 md:border-0 md:pb-1 md:py-0 md:dark:mt-6 md:dark:border-t md:dark:py-8">
+      <div className="border-t border-zinc-100 px-1 py-8 dark:border-zinc-700/40 md:mt-1 md:border-0 md:pb-1 md:py-0">
         <a href="mailto:jane@email.com" className={linkClassName}>
           <span aria-hidden="true" className="relative h-6 w-6 shrink-0">
-            <Image src={iconPaths.mail.light} alt="" width={24} height={24} className="block dark:hidden" />
-            <Image src={iconPaths.mail.dark} alt="" width={24} height={24} className="hidden dark:block" />
+            <Image
+              src={iconPaths.mail.light}
+              alt=""
+              width={24}
+              height={24}
+              className="block dark:hidden"
+            />
+            <Image
+              src={iconPaths.mail.dark}
+              alt=""
+              width={24}
+              height={24}
+              className="hidden dark:block"
+            />
           </span>
           <span>jane@email.com</span>
         </a>

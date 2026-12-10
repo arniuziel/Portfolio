@@ -11,7 +11,7 @@ export default function Uses() {
   return (
     <div className="min-h-screen bg-[#FAFAFA] dark:bg-black">
       <div className="mx-auto flex min-h-screen max-w-[1280px] flex-col bg-white dark:bg-[#17171A] xl:ring-1 xl:ring-inset xl:ring-[#F4F4F5] dark:xl:ring-transparent">
-        <div className="px-4 xl:px-24 xl:[&>header]:py-[18px]">
+        <div className="px-4 xl:px-24 xl:[&>header]:pt-6 xl:[&>header]:pb-3">
           <Navbar active="Uses" />
         </div>
 
@@ -24,9 +24,11 @@ export default function Uses() {
             </h1>
 
             <p className="mt-8 text-base leading-7 text-[#52525B] dark:text-[#A1A1AA]">
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet
-              consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
-              massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi..
+              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+              mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
+              massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut
+              et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit
+              Ut et massa mi..
             </p>
           </header>
 

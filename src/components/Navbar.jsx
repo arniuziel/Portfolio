@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import ThemeSwitcher from "./ThemeSwitcher";
 
 const links = [
@@ -19,14 +20,16 @@ export default function Navbar({ active }) {
         <ul className="flex text-sm font-medium text-zinc-800 dark:text-zinc-200">
           {links.map((link) => (
             <li key={link.path}>
-              <a
+              <Link
                 href={link.path}
                 className={
-                  link.label === active ? "block px-3 py-2 text-teal-500" : "block px-3 py-2 hover:text-teal-500"
+                  link.label === active
+                    ? "block px-3 py-2 text-teal-500"
+                    : "block px-3 py-2 hover:text-teal-500"
                 }
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -43,14 +46,16 @@ export default function Navbar({ active }) {
           <ul className="absolute right-0 z-10 mt-2 w-40 rounded-2xl bg-white p-2 text-sm font-medium text-zinc-800 shadow-md ring-1 ring-zinc-100 dark:bg-zinc-800 dark:text-zinc-200 dark:ring-zinc-700">
             {links.map((link) => (
               <li key={link.path}>
-                <a
+                <Link
                   href={link.path}
                   className={
-                    link.label === active ? "block px-3 py-2 text-teal-500" : "block px-3 py-2 hover:text-teal-500"
+                    link.label === active
+                      ? "block px-3 py-2 text-teal-500"
+                      : "block px-3 py-2 hover:text-teal-500"
                   }
                 >
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
