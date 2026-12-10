@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import UsesSections from "@/components/Uses/UsesSections";
+import Footer from "@/components/Footer";
 
 // eslint-disable-next-line react-refresh/only-export-components
 export const metadata = {
@@ -34,6 +35,8 @@ export default function Uses() {
 
           <UsesSections />
         </main>
+
+        <Footer />
       </div>
     </div>
   );
