@@ -1,9 +1,20 @@
-import BrandIcon from "./BrandIcon";
-
-const skills = [
-  { name: "HTML", icon: "html", level: 35 },
-  { name: "CSS", icon: "css", level: 35 },
-  { name: "JavaScript", icon: "javascript", level: 35 },
+const skillGroups = [
+  {
+    name: "Security assessment",
+    skills: "Nmap, Mimikatz, Evil-WinRM",
+  },
+  {
+    name: "Systems and servers",
+    skills: "Linux, Windows Server, WinRM, Nginx",
+  },
+  {
+    name: "Networking and virtualization",
+    skills: "pfSense, Proxmox",
+  },
+  {
+    name: "Data",
+    skills: "Excel calculations and analysis",
+  },
 ];
 
 export default function SkillsWidget() {
@@ -19,35 +30,15 @@ export default function SkillsWidget() {
         >
           <path d="m13 2-9 12h7l-1 8 10-13h-7z" />
         </svg>
-
         Skills
       </h2>
 
-      <p className="home-card-description">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-        Ut et massa mi.
-      </p>
-
       <ul className="home-skills-list">
-        {skills.map((skill) => (
-          <li key={skill.name} className="home-skill-item">
-            <span className="home-brand">
-              <BrandIcon name={skill.icon} />
-            </span>
-
+        {skillGroups.map((group) => (
+          <li key={group.name} className="home-skill-item">
             <div className="home-skill-details">
-              <h3>{skill.name}</h3>
-
-              <div
-                className="home-progress"
-                role="progressbar"
-                aria-label={skill.name}
-                aria-valuenow={skill.level}
-                aria-valuemin={0}
-                aria-valuemax={100}
-              >
-                <span style={{ width: `${skill.level}%` }} />
-              </div>
+              <h3>{group.name}</h3>
+              <p className="home-skill-description">{group.skills}</p>
             </div>
           </li>
         ))}

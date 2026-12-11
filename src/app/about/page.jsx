@@ -6,38 +6,36 @@ import AboutContactLinks from "@/components/About/AboutContactLinks";
 // Route metadata is required alongside the page in the Next.js app router.
 // eslint-disable-next-line react-refresh/only-export-components
 export const metadata = {
-  title: "Portfolio - About",
-  description: "The about page of my portfolio.",
+  title: "About Arni Sanchez | Cybersecurity Portfolio",
+  description:
+    "Learn about Arni Sanchez, a cybersecurity student at Ensign College.",
 };
 
-const biographyParagraph =
-  "Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi..";
-
 const biographyParagraphs = [
-  biographyParagraph,
-  biographyParagraph,
-  biographyParagraph,
-  biographyParagraph,
+  "I’m Arni Sanchez, a cybersecurity student at Ensign College in Salt Lake City. I’m working toward my bachelor’s degree, which I expect to complete in Winter 2027. I’m still early in my career, and I enjoy learning how technology works and how to keep it secure.",
+  "Much of what I’ve learned so far has come from hands-on practice. In my home lab, I’ve configured Linux and Windows Server, worked with WinRM and Certificate Authorities, and set up pfSense for routing and network security. I’ve also used Proxmox for virtual machines and troubleshot Nginx.",
+  "I practice security assessment in test environments with tools like Nmap, Mimikatz, and Evil-WinRM. I hold TestOut Linux Pro and PC Pro certifications, and I’ve completed additional LinkedIn Learning coursework in detection engineering and CySA+ compliance and assessment topics.",
+  "I’m looking for an entry-level opportunity where I can keep learning, contribute thoughtfully, and grow alongside an experienced team. I’m also interested in open-source tools, ethical hacking, and penetration testing.",
 ];
 
 export default function About() {
   return (
     <div className="min-h-screen bg-[#FAFAFA] dark:bg-black">
-      <div className="mx-auto flex min-h-screen max-w-[1280px] flex-col bg-white dark:bg-[#17171A] xl:ring-1 xl:ring-inset xl:ring-[#F4F4F5] dark:xl:ring-transparent">
+      <div className="mx-auto flex min-h-screen max-w-[1280px] flex-col bg-white dark:bg-[#17171A]">
         <div className="px-4 xl:px-24 xl:[&>header]:pt-6 xl:[&>header]:pb-3">
           <Navbar active="About" />
         </div>
 
         <main className="flex-1 px-4 pb-16 xl:px-36 xl:pb-16 xl:pt-6">
           <div className="grid grid-cols-1 gap-y-6 pt-6 xl:grid-cols-[464px_464px] xl:grid-rows-[452px_348px] xl:gap-x-16 xl:gap-y-6 xl:pt-0">
-            <figure className="relative aspect-[392/452] w-full overflow-hidden xl:col-start-2 xl:row-start-1 xl:aspect-auto xl:h-[452px] xl:rounded-xl">
+            <figure className="relative mx-auto aspect-square w-full max-w-[320px] overflow-hidden xl:col-start-2 xl:row-start-1 xl:mx-0 xl:aspect-auto xl:h-[360px] xl:max-w-[360px] xl:w-[360px] xl:justify-self-center xl:self-center xl:rounded-xl">
               <Image
                 src="/about/portrait.png"
-                alt="Portrait of Jane"
+                alt="Portrait of Arni Sanchez"
                 width={1024}
-                height={999}
-                sizes="(min-width: 1280px) 464px, 100vw"
-                className="absolute left-[-33.27%] top-[-0.04%] h-[125.35%] w-[148.16%] max-w-none xl:left-[-20.21%] xl:top-[-0.07%] xl:h-[123.14%] xl:w-[122.95%]"
+                height={1024}
+                sizes="(min-width: 392px) 360px, 100vw"
+                className="h-full w-full object-cover object-[50%_35%]"
               />
             </figure>
 
@@ -49,14 +47,8 @@ export default function About() {
                 id="about-heading"
                 className="grid text-[32px] font-bold leading-10 tracking-[-0.0032px] text-[#272729] dark:text-[#F4F4F5] xl:text-5xl xl:leading-[56px] xl:tracking-[-0.008px]"
               >
-                <span className="col-start-1 row-start-1 dark:invisible xl:dark:visible">
-                  I’m Jane. I live in New York City, where I develop the future.
-                </span>
-
-                <span className="invisible col-start-1 row-start-1 dark:visible xl:dark:invisible">
-                  <span className="block">Software engineer, father, and</span>
-                  <span className="block">believer</span>
-                </span>
+                I’m Arni Sanchez, a cybersecurity student building secure
+                systems.
               </h1>
 
               {biographyParagraphs.map((paragraph, index) => (
@@ -69,7 +61,7 @@ export default function About() {
               ))}
             </section>
 
-            <div className="xl:col-start-2 xl:row-start-2">
+            <div className="mx-auto w-full max-w-[320px] xl:col-start-2 xl:row-start-2 xl:mx-0 xl:w-[360px] xl:max-w-[360px] xl:justify-self-center">
               <AboutContactLinks />
             </div>
           </div>
