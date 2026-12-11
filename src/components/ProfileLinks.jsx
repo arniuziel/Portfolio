@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { publicAssetPath } from "@/lib/publicAssetPath";
 
 const emailAddress = "uziel@ensign.edu";
 
@@ -40,14 +41,14 @@ export default function ProfileLinks({
           className={linkClassName}
         >
           <Image
-            src={`/about/${link.icon}-light.svg`}
+            src={publicAssetPath(`/about/${link.icon}-light.svg`)}
             alt=""
             width={24}
             height={24}
             className="block dark:hidden"
           />
           <Image
-            src={`/about/${link.icon}-dark.svg`}
+            src={publicAssetPath(`/about/${link.icon}-dark.svg`)}
             alt=""
             width={24}
             height={24}

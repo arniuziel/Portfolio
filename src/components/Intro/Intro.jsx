@@ -1,11 +1,12 @@
 import Image from "next/image";
 import ProfileLinks from "@/components/ProfileLinks";
+import { publicAssetPath } from "@/lib/publicAssetPath";
 
 export default function Intro() {
   return (
     <section className="home-intro" aria-labelledby="intro-title">
       <Image
-        src="/about/portrait.png"
+        src={publicAssetPath("/about/portrait.png")}
         alt="Portrait of Arni Sanchez"
         width={288}
         height={288}

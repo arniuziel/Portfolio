@@ -2,6 +2,7 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AboutContactLinks from "@/components/About/AboutContactLinks";
+import { publicAssetPath } from "@/lib/publicAssetPath";
 
 // Route metadata is required alongside the page in the Next.js app router.
 // eslint-disable-next-line react-refresh/only-export-components
@@ -30,7 +31,7 @@ export default function About() {
           <div className="grid grid-cols-1 gap-y-6 pt-6 xl:grid-cols-[464px_464px] xl:grid-rows-[452px_348px] xl:gap-x-16 xl:gap-y-6 xl:pt-0">
             <figure className="relative mx-auto aspect-square w-full max-w-[320px] overflow-hidden xl:col-start-2 xl:row-start-1 xl:mx-0 xl:aspect-auto xl:h-[360px] xl:max-w-[360px] xl:w-[360px] xl:justify-self-center xl:self-center xl:rounded-xl">
               <Image
-                src="/about/portrait.png"
+                src={publicAssetPath("/about/portrait.png")}
                 alt="Portrait of Arni Sanchez"
                 width={1024}
                 height={1024}
