@@ -43,8 +43,8 @@
 
 .home-page .home-avatar {
   display: block;
-  width: 160px;
-  height: 160px;
+  width: 176px;
+  height: 176px;
   align-self: center;
   border: 1px solid var(--home-border);
   border-radius: 50%;
@@ -200,6 +200,63 @@
   line-height: 24px;
 }
 
+/* Newsletter placeholder */
+
+.home-page .home-signup {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.home-page .home-signup input {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e4e4e7;
+  border-radius: 6px;
+  background: var(--home-surface);
+  color: var(--home-text);
+  font: inherit;
+  font-size: 14px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 3%);
+}
+
+.home-page .home-signup input::placeholder {
+  color: var(--home-muted);
+}
+
+.home-page .home-signup input[aria-invalid="true"] {
+  border-color: #dc2626;
+}
+
+.home-page .home-signup button {
+  height: 40px;
+  flex-shrink: 0;
+  padding-inline: 14px;
+  border-radius: 6px;
+  background: #27272a;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.home-page .home-signup-note {
+  margin-top: 8px;
+  color: var(--home-muted);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.home-page .home-signup-note[data-status="error"] {
+  color: #b91c1c;
+}
+
+.home-page .home-signup-note[data-status="success"] {
+  color: #15803d;
+}
+
 /* Education and certifications */
 
 .home-page .home-work-list {
@@ -291,8 +348,8 @@
 /* Tablet */
 @media (min-width: 768px) {
   .home-page .home-avatar {
-    width: 220px;
-    height: 220px;
+    width: 240px;
+    height: 240px;
   }
 }
 
@@ -317,8 +374,8 @@
   .home-page .home-avatar {
     grid-column: 2;
     grid-row: 1;
-    width: 280px;
-    height: 280px;
+    width: 300px;
+    height: 300px;
     justify-self: center;
   }
 
@@ -354,6 +411,10 @@
   .home-page .home-card {
     padding: 20px;
   }
+
+  .home-page .home-signup {
+    gap: 10px;
+  }
 }
 
 /* Dark theme */
@@ -368,6 +429,19 @@
   background: #000000;
 }
 
+.dark .home-page .home-signup input,
 .dark .home-page .home-articles > article > p:first-child {
   border-color: #3f3f46;
+}
+
+.dark .home-page .home-signup button {
+  background: #3f3f46;
+}
+
+.dark .home-page .home-signup-note[data-status="error"] {
+  color: #fca5a5;
+}
+
+.dark .home-page .home-signup-note[data-status="success"] {
+  color: #86efac;
 }

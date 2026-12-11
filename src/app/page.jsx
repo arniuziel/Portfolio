@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Intro from "@/components/Intro/Intro";
 import ArticleCard from "@/components/ArticleCard";
 import Footer from "@/components/Footer";
+import SignupWidget from "@/components/SignupWidget";
 import CertificationsWidget from "@/components/CertificationsWidget";
 import EducationWidget from "@/components/EducationWidget";
 import SkillsWidget from "@/components/SkillsWidget";
@@ -57,6 +58,7 @@ export default function Home() {
             </section>
 
             <aside className="home-sidebar">
+              <SignupWidget />
               <CertificationsWidget />
               <EducationWidget />
               <SkillsWidget />
